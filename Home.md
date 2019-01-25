@@ -1,3 +1,5 @@
+**No longer maintained due to replaced scanner**
+
 Welcome to the ScanDPI wiki!
 
 ScanDPI as a project started by editing the smali-code of HP All-in-One Printer Remote. The app was already halfway coded to have support for 600 DPI.
